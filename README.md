@@ -1,9 +1,9 @@
 # CMSScanner
 
 [![Gem Version](https://badge.fury.io/rb/cms_scanner.svg)](https://badge.fury.io/rb/cms_scanner)
-![Build](https://github.com/wpscanteam/CMSScanner/workflows/Build/badge.svg)
-[![Coverage Status](https://img.shields.io/coveralls/wpscanteam/CMSScanner.svg)](https://coveralls.io/r/wpscanteam/CMSScanner)
-[![Code Climate](https://api.codeclimate.com/v1/badges/b90b7f9f6982792ef8d6/maintainability)](https://codeclimate.com/github/wpscanteam/CMSScanner/maintainability)
+![Build](https://github.com/hatanhack/CMSScanner/workflows/Build/badge.svg)
+[![Coverage Status](https://img.shields.io/coveralls/hatanhack/CMSScanner.svg)](https://coveralls.io/r/hatanhack/CMSScanner)
+[![Code Climate](https://api.codeclimate.com/v1/badges/b90b7f9f6982792ef8d6/maintainability)](https://codeclimate.com/github/hatanhack/CMSScanner/maintainability)
 
 The goal of this gem is to provide a quick and easy way to create a CMS/WebSite Scanner by acting like a Framework and providing classes, formatters etc.
 
@@ -19,7 +19,7 @@ Install Dependencies: `bundle install`
 
 ## Contributing
 
-1. Fork it ( https://github.com/wpscanteam/CMSScanner/fork )
+1. Fork it ( https://github.com/hatanhack/CMSScanner/fork )
 2. Create your feature branch (`git checkout -b my-new-feature`)
 3. Commit your changes (`git commit -am 'Add some feature'`)
 4. Push to the branch (`git push origin my-new-feature`)

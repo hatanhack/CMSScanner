@@ -13,7 +13,7 @@ Gem::Specification.new do |s|
   s.email                 = ['team@wpscan.org']
   s.summary               = 'CMSScan Gem Example'
   s.description           = 'CMSScanner Implementation Example'
-  s.homepage              = 'https://github.com/wpscanteam/CMSScanner'
+  s.homepage              = 'https://github.com/hatanhack/CMSScanner'
   s.license               = 'MIT'
 
   s.files                 = Dir.glob('lib/**/*') + Dir.glob('app/**/*')

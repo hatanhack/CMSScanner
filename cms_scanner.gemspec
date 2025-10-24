@@ -12,7 +12,7 @@ Gem::Specification.new do |s|
   s.email                 = ['contact@wpscan.com']
   s.summary               = 'CMS Scanner Framework (experimental)'
   s.description           = 'Framework to provide an easy way to implement CMS Scanners'
-  s.homepage              = 'https://github.com/wpscanteam/CMSScanner'
+  s.homepage              = 'https://github.com/hatanhack/CMSScanner'
   s.license               = 'MIT'
 
   s.files                 = Dir.glob('lib/**/*') + Dir.glob('app/**/*') + %w[LICENSE README.md]
